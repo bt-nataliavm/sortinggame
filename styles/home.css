@@ -107,14 +107,22 @@
   display: grid;
   justify-items: center;
 }
+/* The drawing has a shadow on its left, so its stone is 6.2% right of the picture's middle: this puts the stone in the middle. */
+.podium > .pic:first-child,
+.ped > .pic:first-child {
+  translate: -6.2% 0;
+}
 .cloth {
   position: absolute;
-  left: 100px;
+  left: 85px;
   top: 6px;
 }
 .podium .chest {
   position: absolute;
-  bottom: 66px;
+  bottom: 76px;
+}
+.podium .chest.box {
+  bottom: 40px;
 }
 .streak {
   position: absolute;
