@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Collect the files the game needs
-        run: mkdir dist && cp -r index.html art src styles vendor dist/
+        run: node tools/dist.mjs dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

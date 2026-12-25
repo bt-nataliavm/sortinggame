@@ -6,6 +6,7 @@ import { ui, open, close, go, onUi } from "./core/ui.js";
 import { save, change, params, growLives, still } from "./core/save.js";
 import { mountVfx } from "./game/vfx.js";
 import { music } from "./core/music.js";
+import { startPwa } from "./core/pwa.js";
 import { play, start } from "./game/play.js";
 import { Home } from "./screens/home.js";
 import { NoAds } from "./screens/shop.js";
@@ -102,6 +103,7 @@ document.addEventListener("visibilitychange", () => {
 });
 document.addEventListener("contextmenu", (e) => e.preventDefault());
 const splash = document.getElementById("splash");
+startPwa(splash);
 const ready = () => {
   splash.classList.add("gone");
   setTimeout(() => splash.remove(), 500);

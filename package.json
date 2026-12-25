@@ -1,1 +1,1 @@
-{"type":"module","private":true,"name":"sorting-game","scripts":{"start":"python3 -m http.server 8080","check":"node tools/levels.mjs && node tools/rules.mjs","look":"node tools/look.mjs --out /tmp/look --sheets"}}
+{"type":"module","private":true,"name":"sorting-game","scripts":{"start":"python3 -m http.server 8080","check":"node tools/levels.mjs && node tools/rules.mjs","dist":"node tools/dist.mjs","pwa":"node tools/pwa.mjs","look":"node tools/look.mjs --out /tmp/look --sheets"}}
