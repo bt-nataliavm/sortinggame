@@ -4,7 +4,7 @@ A goods-sort puzzle: put three of the same item on one shelf to clear them, empt
 10 chapters, from a cafe to the Swiss Alps. Runs in any browser, made for a phone held upright. No build step.
 
     npm start            # http://localhost:8080
-    npm run check        # a robot plays every level and reports how often it wins
+    npm run check        # a robot plays every level and reports how often it wins; then random games test the rules
 
 `?level=20` opens a level. `?frame=<id>` opens a fixed picture of a screen or popup (the list is in `src/frames.js`), with nothing saved.
 
@@ -17,6 +17,7 @@ A goods-sort puzzle: put three of the same item on one shelf to clear them, empt
 | `src/game/board.js`, `play.js`, `vfx.js` | the shelves on screen, one go at a level, the particles |
 | `src/screens`, `src/popups`, `src/ui/kit.js` | the interface; one function for each component |
 | `styles/tokens.css` | the palette and the text styles |
+| `styles/app.css` | buttons, popups and the rest of the kit; `home`, `collection`, `chests` and `game` style their screens |
 | `art/` | the pictures, exported from the design file |
 
 Purchases and ads are stand-ins: no payment is taken and no ad is loaded. Progress is kept in the browser's local storage.

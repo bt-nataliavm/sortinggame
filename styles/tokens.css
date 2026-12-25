@@ -1,27 +1,139 @@
 /* The palette (Figma variables <group>/<shade>) and the text styles (Baloo 2, Bold and ExtraBold). Every colour in the app is one of these. */
-@font-face { font-family: "Baloo 2"; src: url("../vendor/baloo-2.woff") format("woff"); font-weight: 400 800; font-display: block; }
+@font-face {
+  font-family: "Baloo 2";
+  src: url("../vendor/baloo-2.woff") format("woff");
+  font-weight: 400 800;
+  font-display: block;
+}
 :root {
   --font: "Baloo 2", "Arial Rounded MT Bold", system-ui, sans-serif;
-  --p-white: #ffffff; --p-black: #000000;
-  --p-navy-900: #04243f; --p-navy-800: #02406b; --p-navy-700: #045081; --p-navy-600: #02568b;
-  --p-blue-700: #066cad; --p-blue-600: #0d76b9; --p-blue-500: #0b87dc; --p-blue-400: #1f9df5; --p-blue-300: #5cc4ff; --p-blue-200: #a9dcf8; --p-blue-100: #dff3ff;
-  --p-purple-900: #2c1a40; --p-purple-800: #442c5e; --p-purple-700: #543872; --p-purple-600: #6a1ba6; --p-purple-500: #8f32d6; --p-purple-400: #b04df0; --p-purple-300: #d29bff;
-  --p-magenta-600: #8707c3; --p-magenta-500: #b012e0; --p-magenta-400: #d61ff4; --p-pink-500: #e2388f; --p-pink-400: #ff6fc1;
-  --p-red-800: #5c1420; --p-red-700: #7d1c2a; --p-red-600: #a11212; --p-red-500: #d3240f; --p-red-400: #f04438; --p-red-300: #ff8a7a;
-  --p-green-700: #04791f; --p-green-600: #05a02a; --p-green-500: #06c02c; --p-green-400: #3ae84a; --p-green-300: #a3f58f;
-  --p-yellow-600: #f59a0a; --p-yellow-500: #feb21e; --p-yellow-400: #fdd01f; --p-yellow-300: #ffe25e; --p-yellow-200: #fff3b0;
-  --p-orange-600: #b0560c; --p-orange-500: #dc8815; --p-orange-400: #ff8f2e; --p-cyan-400: #4fe0f0;
-  --p-ice-400: #8fd8f5; --p-ice-200: #d9f5ff;
-  --p-brown-900: #2b1606; --p-brown-800: #542b06; --p-brown-700: #7a4300; --p-brown-500: #a4703a; --p-brown-300: #cdb08a; --p-sand-400: #d9c3a8; --p-sand-300: #e6d5c2; --p-sand-200: #f4e8d8; --p-cream: #fef9f2;
-  --p-gray-600: #5d6b78; --p-gray-400: #9aa8b4; --p-gray-200: #d5dde4;
-  --ease-pop: cubic-bezier(.3, 1.5, .5, 1); --ease-out: cubic-bezier(.2, .8, .3, 1);
+  --p-white: #ffffff;
+  --p-black: #000000;
+  --p-navy-900: #04243f;
+  --p-navy-800: #02406b;
+  --p-navy-700: #045081;
+  --p-navy-600: #02568b;
+  --p-blue-700: #066cad;
+  --p-blue-600: #0d76b9;
+  --p-blue-500: #0b87dc;
+  --p-blue-400: #1f9df5;
+  --p-blue-300: #5cc4ff;
+  --p-blue-200: #a9dcf8;
+  --p-blue-100: #dff3ff;
+  --p-purple-900: #2c1a40;
+  --p-purple-800: #442c5e;
+  --p-purple-700: #543872;
+  --p-purple-600: #6a1ba6;
+  --p-purple-500: #8f32d6;
+  --p-purple-400: #b04df0;
+  --p-purple-300: #d29bff;
+  --p-magenta-600: #8707c3;
+  --p-magenta-500: #b012e0;
+  --p-magenta-400: #d61ff4;
+  --p-pink-500: #e2388f;
+  --p-pink-400: #ff6fc1;
+  --p-red-800: #5c1420;
+  --p-red-700: #7d1c2a;
+  --p-red-600: #a11212;
+  --p-red-500: #d3240f;
+  --p-red-400: #f04438;
+  --p-red-300: #ff8a7a;
+  --p-green-700: #04791f;
+  --p-green-600: #05a02a;
+  --p-green-500: #06c02c;
+  --p-green-400: #3ae84a;
+  --p-green-300: #a3f58f;
+  --p-yellow-600: #f59a0a;
+  --p-yellow-500: #feb21e;
+  --p-yellow-400: #fdd01f;
+  --p-yellow-300: #ffe25e;
+  --p-yellow-200: #fff3b0;
+  --p-orange-600: #b0560c;
+  --p-orange-500: #dc8815;
+  --p-orange-400: #ff8f2e;
+  --p-cyan-400: #4fe0f0;
+  --p-ice-400: #8fd8f5;
+  --p-ice-200: #d9f5ff;
+  --p-brown-900: #2b1606;
+  --p-brown-800: #542b06;
+  --p-brown-700: #7a4300;
+  --p-brown-500: #a4703a;
+  --p-brown-300: #cdb08a;
+  --p-sand-400: #d9c3a8;
+  --p-sand-300: #e6d5c2;
+  --p-sand-200: #f4e8d8;
+  --p-cream: #fef9f2;
+  --p-gray-600: #5d6b78;
+  --p-gray-400: #9aa8b4;
+  --p-gray-200: #d5dde4;
+  --ease-pop: cubic-bezier(0.3, 1.5, 0.5, 1);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.3, 1);
 }
-[class*="t-bold-"], [class*="t-extrabold-"] { font-family: var(--font); font-weight: 700; }
-[class*="t-extrabold-"] { font-weight: 800; }
-.t-bold-11 { font-size: 11px; line-height: 13px } .t-extrabold-11 { font-size: 11px; line-height: 13px }
-.t-bold-12 { font-size: 12px; line-height: 15px } .t-extrabold-12 { font-size: 12px; line-height: 14px }
-.t-bold-14 { font-size: 14px; line-height: 18px } .t-extrabold-14 { font-size: 14px; line-height: 18px }
-.t-bold-16 { font-size: 16px; line-height: 20px } .t-extrabold-16 { font-size: 16px; line-height: 20px }
-.t-bold-18 { font-size: 18px; line-height: 23px } .t-extrabold-18 { font-size: 18px; line-height: 22px }
-.t-extrabold-20 { font-size: 20px; line-height: 24px } .t-extrabold-24 { font-size: 24px; line-height: 28px }
-.t-extrabold-28 { font-size: 28px; line-height: 32px } .t-extrabold-36 { font-size: 36px; line-height: 40px } .t-extrabold-48 { font-size: 48px; line-height: 52px }
+[class*="t-bold-"],
+[class*="t-extrabold-"] {
+  font-family: var(--font);
+  font-weight: 700;
+}
+[class*="t-extrabold-"] {
+  font-weight: 800;
+}
+.t-bold-11 {
+  font-size: 11px;
+  line-height: 13px;
+}
+.t-extrabold-11 {
+  font-size: 11px;
+  line-height: 13px;
+}
+.t-bold-12 {
+  font-size: 12px;
+  line-height: 15px;
+}
+.t-extrabold-12 {
+  font-size: 12px;
+  line-height: 14px;
+}
+.t-bold-14 {
+  font-size: 14px;
+  line-height: 18px;
+}
+.t-extrabold-14 {
+  font-size: 14px;
+  line-height: 18px;
+}
+.t-bold-16 {
+  font-size: 16px;
+  line-height: 20px;
+}
+.t-extrabold-16 {
+  font-size: 16px;
+  line-height: 20px;
+}
+.t-bold-18 {
+  font-size: 18px;
+  line-height: 23px;
+}
+.t-extrabold-18 {
+  font-size: 18px;
+  line-height: 22px;
+}
+.t-extrabold-20 {
+  font-size: 20px;
+  line-height: 24px;
+}
+.t-extrabold-24 {
+  font-size: 24px;
+  line-height: 28px;
+}
+.t-extrabold-28 {
+  font-size: 28px;
+  line-height: 32px;
+}
+.t-extrabold-36 {
+  font-size: 36px;
+  line-height: 40px;
+}
+.t-extrabold-48 {
+  font-size: 48px;
+  line-height: 52px;
+}
