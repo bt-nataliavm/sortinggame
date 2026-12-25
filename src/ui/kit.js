@@ -44,7 +44,7 @@ export function Button({ kind = "gold", size = "l", ad, onClick, disabled, child
   return html`<button class=${`btn ${kind} ${size} ${cls}`} disabled=${disabled} aria-label=${label} onClick=${tap(onClick)}><span class="btn-face ${size === "s" ? "t-extrabold-18" : size === "xs" ? "t-extrabold-16" : "t-extrabold-28"}">${children}</span>${ad && !save.noAds && html`<${Pic} n="ads" w=${size === "xs" ? 28 : 40} cls="btn-ad"/>`}</button>`;
 }
 export const Round = ({ art, icon, off, onClick, label, size = 62, w }) =>
-  html`<button class="round" aria-label=${label} aria-pressed=${off === undefined ? undefined : !off} onClick=${tap(onClick)} style=${`width:${size}px;height:${size * 1.02}px;background-image:url(art/ui/${off ? "menu_gray" : "menu_blue"}.webp)`}>${art && html`<${Pic} n=${art} w=${w || size * 0.44}/>`}${icon}</button>`;
+  html`<button class="round" aria-label=${label} aria-pressed=${off === undefined ? undefined : !off} onClick=${tap(onClick)} style=${`width:${size}px;height:${size * 1.02}px;background-image:url(art/ui/${off ? "menu_gray" : "menu_blue"}.webp)${off ? ";background-size:93% 95%" : ""}`}>${art && html`<${Pic} n=${art} w=${w || size * 0.44}/>`}${icon}</button>`;
 /** a white line icon over a round picture */
 export const Glyph = ({ d, w = 24 }) => html`<svg class="glyph" viewBox="0 0 24 24" width=${w} height=${w}><path d=${d}/></svg>`;
 export const Close = ({ onClick, cls = "" }) =>

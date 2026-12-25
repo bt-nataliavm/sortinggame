@@ -52,7 +52,7 @@
 .flag small {
   opacity: 0.85;
 }
-.last {
+.hud-time.last {
   color: var(--p-red-300);
   animation: beat 1s infinite;
 }
@@ -282,7 +282,7 @@
   place-items: end center;
 }
 .b-bfly img {
-  width: 44px;
+  width: 38px;
   animation: flutter 0.9s infinite ease-in-out;
 }
 .b-item:has(.b-bfly) .b-spr {
@@ -500,6 +500,12 @@
 .plus {
   position: absolute;
   top: -20px;
+}
+.short .winchests {
+  margin-top: 12px;
+}
+.short .plus {
+  top: -14px;
 }
 .winbtns {
   display: grid;

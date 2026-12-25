@@ -24,7 +24,7 @@ const WORDS = {
   SETTINGS: ["AJUSTES", "EINSTELLUNGEN", "RÉGLAGES", "НАСТРОЙКИ", "INSTÄLLNINGAR", "AJUSTES"],
   Languages: ["Idiomas", "Sprachen", "Langues", "Языки", "Språk", "Idiomas"],
   Support: ["Ayuda", "Hilfe", "Aide", "Помощь", "Hjälp", "Ajuda"],
-  "TIME IS UP!": ["¡SE ACABÓ EL TIEMPO!", "ZEIT ABGELAUFEN!", "TEMPS ÉCOULÉ !", "ВРЕМЯ ВЫШЛО!", "TIDEN ÄR UTE!", "ACABOU O TEMPO!"],
+  "TIME IS UP!": ["¡SIN TIEMPO!", "ZEIT ABGELAUFEN!", "TEMPS ÉCOULÉ !", "ВРЕМЯ ВЫШЛО!", "TIDEN ÄR UTE!", "ACABOU O TEMPO!"],
   "NO MORE MOVES": ["SIN MOVIMIENTOS", "KEINE ZÜGE MEHR", "PLUS DE COUPS", "НЕТ ХОДОВ", "INGA FLER DRAG", "SEM JOGADAS"],
   "ARE YOU SURE?": ["¿SEGURO?", "BIST DU SICHER?", "VRAIMENT ?", "ВЫ УВЕРЕНЫ?", "ÄR DU SÄKER?", "TEM CERTEZA?"],
   "You will lose your achievements!": [

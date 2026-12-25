@@ -270,7 +270,7 @@ p em {
 .round {
   display: grid;
   place-items: center;
-  background-size: 100% 100%;
+  background: 50% 0 / 100% 100% no-repeat;
   transition: transform 0.12s;
   flex: none;
 }
@@ -471,6 +471,13 @@ p em {
     opacity: 0;
   }
 }
+.layer:has(> .scene) {
+  background: color-mix(in srgb, var(--p-black) 90%, transparent);
+}
+/* the words under a scene would run into its own */
+#ui:has(> .layer > .scene) :is(.streak, .signpost b) {
+  visibility: hidden;
+}
 .layer.leaving {
   opacity: 0;
   transition: opacity 0.17s;
@@ -528,6 +535,9 @@ p em {
   --h2: var(--p-orange-600);
   --h3: var(--p-brown-700);
   --h4: var(--p-brown-800);
+}
+.pop-title h2 {
+  text-transform: uppercase;
 }
 .pop-title {
   height: 62px;
@@ -608,6 +618,9 @@ p em {
   transform: none;
   z-index: 4;
 }
+.corner:has(.pop-head) .pop-top {
+  top: -41px;
+}
 .corner .pop-title {
   padding-left: 50px;
 }
@@ -619,6 +632,9 @@ p em {
   min-height: 48px;
   text-shadow: 0 2px 3px var(--p-black);
   touch-action: none;
+}
+.short .hold {
+  top: calc(100% + 8px);
 }
 .peeking .layer {
   background: none;
@@ -988,6 +1004,7 @@ textarea {
 .ring-item {
   position: absolute;
   display: grid;
+  justify-content: center;
   justify-items: center;
   animation: fly 0.55s var(--ease-pop) calc(var(--i) * 0.1s) backwards;
   --a: calc(var(--i) * 360deg / var(--n) - 90deg);
@@ -1068,6 +1085,10 @@ textarea {
 .after.on {
   opacity: 1;
   pointer-events: auto;
+}
+.last .row {
+  gap: 8px;
+  scale: 0.95;
 }
 .lastart {
   position: relative;
@@ -1239,4 +1260,10 @@ textarea {
 #ui:has(.pop-status) .top,
 #ui:has(.pop-status) .hud > * {
   visibility: hidden;
+}
+
+/* the last letters of a long "Free" keep clear of the film strip */
+.l-lives .btn-ad {
+  right: -18px;
+  top: -17px;
 }

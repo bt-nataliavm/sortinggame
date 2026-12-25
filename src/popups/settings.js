@@ -14,7 +14,7 @@ export function Settings() {
   return html`<${Popup} title=${t("SETTINGS")}><${Toggles}/><div class="rows"><${Row} icon="i_lang" text=${t("Languages")} onClick=${() => open("languages")}/><${Row} icon="i_privacy" text="Privacy Policy" onClick=${() => open("text", { id: "privacy" })}/><${Row} icon="i_terms" text="Terms And Conditions" onClick=${() => open("text", { id: "terms" })}/><${Row} icon="i_rules" text="Consent Form" onClick=${() => open("text", { id: "consent" })}/><${Row} icon="i_contacts" text=${t("Support")} onClick=${() => open("support")}/></div><button class="link t-bold-14" onClick=${tap(() => open("resetgame"))}>Reset progress</button><small class="t-bold-12 brown">1.0.0</small><//>`;
 }
 export const Reset = () =>
-  html`<${Popup} title="RESET PROGRESS?"><${Pic} n="corgi_cry" h="110"/><p class="t-bold-16 brown">This clears your levels, gems and cards on this device. It cannot be undone.</p><div class="row"><${Button} kind="red" onClick=${() => {
+  html`<${Popup} title="RESET PROGRESS?" cls="corner" top=${html`<${Pic} n="corgi_cry" h="104"/>`}><p class="t-bold-16 brown">This clears your levels, gems and cards on this device. It cannot be undone.</p><div class="row"><${Button} kind="red" onClick=${() => {
     reset();
     go("home");
   }}>${t("Yes")}<//><${Button} kind="green" onClick=${() => close()}>${t("No")}<//></div><//>`;
@@ -70,9 +70,7 @@ export function Support() {
 }
 export function Rate() {
   const [n, set] = useState(0);
-  return html`<${Popup} title="ENJOYING IT?" cls="corner" top=${html`<${Pic} n="corgi_love" h="104"/>`}><p class="t-bold-16 brown">${n ? "Thank you!" : "Tap a star to rate it."}</p><div class="stars5">${[
-    5,
-  ].map(
+  return html`<${Popup} title="ENJOYING IT?" cls="corner" top=${html`<${Pic} n="corgi_love" h="104"/>`}><p class="t-bold-16 brown">${n ? "Thank you!" : "Tap a star to rate it."}</p><div class="stars5">${[1, 2, 3, 4, 5].map(
     (i) =>
       html`<button aria-label=${`${i} stars`} class=${i <= n ? "on" : ""} onClick=${tap(() => {
         set(i);

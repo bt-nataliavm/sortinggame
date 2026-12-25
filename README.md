@@ -6,6 +6,8 @@ A goods-sort puzzle: put three of the same item on one shelf to clear them, empt
     npm start            # http://localhost:8080
     npm run check        # a robot plays every level and reports how often it wins; then random games test the rules
 
+    npm run look         # photographs every screen, popup and level into /tmp/look and measures them (needs Playwright)
+
 `?level=20` opens a level. `?frame=<id>` opens a fixed picture of a screen or popup (the list is in `src/frames.js`), with nothing saved.
 
 | Where | What |
@@ -19,5 +21,8 @@ A goods-sort puzzle: put three of the same item on one shelf to clear them, empt
 | `styles/tokens.css` | the palette and the text styles |
 | `styles/app.css` | buttons, popups and the rest of the kit; `home`, `collection`, `chests` and `game` style their screens |
 | `art/` | the pictures, exported from the design file |
+
+`.claude/agents/visual-check.md` is an agent for Claude Code that takes those pictures and lists the visual bugs in them: ask Claude to
+run the visual-check agent.
 
 Purchases and ads are stand-ins: no payment is taken and no ad is loaded. Progress is kept in the browser's local storage.

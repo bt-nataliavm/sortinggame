@@ -3,6 +3,12 @@ import { save, change, limitLeft, useLimit } from "../core/save.js";
 import { open, close } from "../core/ui.js";
 import { watch, reward, openPacks } from "../popups/flow.js";
 
+/* the pack's tier, its price in gems */
+const CARD_PACKS = [
+  [1, 20],
+  [3, 50],
+  [5, 120],
+];
 const PACKS = [
   { n: 9, art: "sh_g1", free: 1 },
   { n: 99, art: "sh_g2", price: "$0.99" },
@@ -49,17 +55,16 @@ export function Shop() {
         })} art=${html`<${Pic} n="sh_noads" h="88"/>`}/>`
     }
     <h2 class="t-extrabold-20 white">Gem Packs</h2><div class="packs">${PACKS.map((_, i) => html`<${GemPack} i=${i}/>`)}</div>
-    <h2 class="t-extrabold-20 white">Card Packs</h2><div class="packs">${[5].map(
-      (p, i) =>
+    <h2 class="t-extrabold-20 white">Card Packs</h2><div class="packs">${CARD_PACKS.map(
+      ([p, price]) =>
         html`<div class="gempack"><${Pic} n=${`pack${p}`} h="88"/><${Button} kind="gold" size="xs" onClick=${() => {
-          const c = [120][i];
-          if (save.gems < c) return open("gems");
+          if (save.gems < price) return open("gems");
           change((s) => {
-            s.gems -= c;
+            s.gems -= price;
             s.packs.push(p);
           });
           openPacks(then);
-        }}><${Pic} n="gem" h="22"/>${[20, 50, 120][i]}<//></div>`,
+        }}><${Pic} n="gem" h="22"/>${price}<//></div>`,
     )}</div>
     <p class="t-bold-12 white note">Prices are examples. No payment is taken in this version.</p></div></div>`;
 }

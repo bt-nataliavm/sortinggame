@@ -150,8 +150,8 @@
 }
 .signpost b {
   position: absolute;
-  top: 14px;
-  transform: rotate(-4deg);
+  transform: translate(-50%, -50%) rotate(-4deg);
+  white-space: nowrap;
   line-height: 17px;
 }
 .corgi {

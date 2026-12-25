@@ -20,6 +20,8 @@ const pop =
   };
 const inGame = (n, name, props) => () => {
   at(n);
+  for (const k of ["bfly", "dispenser", "ice", "gold", "cage"]) save.seen["n" + k] = 1; // no first-time card over it
+  for (const k in save.boosters) save.seen["b" + k] = 1;
   start(n);
   play.moved = true;
   if (name) open(name, props);
